@@ -1,0 +1,5 @@
+{
+  "name": "xindea",
+  "compatibility_date": "2026-01-20",
+  "main": "./_worker.js"
+}
